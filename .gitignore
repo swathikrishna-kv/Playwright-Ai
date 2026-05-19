@@ -1,0 +1,18 @@
+# Playwright saved login session (cookies / localStorage)
+playwright/.auth/*.json
+playwright/.chrome-profile/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Test / tooling
+.pytest_cache/
+test-results/
+logs/
+
+# Playwright CLI
+.playwright-cli/
